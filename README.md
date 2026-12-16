@@ -108,7 +108,6 @@ Biblioteca de material de estudio, guías y recursos descargables.
 
 Colección de proyectos prácticos desarrollados durante mi aprendizaje en Python, organizados por dificultad en un repositorio independiente.
 
-- 🍝 **[Basta Fazoolin' — Restaurant Management System](https://github.com/guillegiuu/python-mini-projects/tree/main/mini-projects/basta-fazoolin):** POO, composición de objetos, gestión de franquicias y menús.
 - 🧠 Algoritmos y estructuras de datos aplicados.
 - 🐍 Ejercicios y mini proyectos de Python organizados por nivel.
 
