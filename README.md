@@ -40,11 +40,13 @@ Cada sección representa una etapa de mi desarrollo profesional.
 
 ## 🐍 Python
 
-Todo mi recorrido de aprendizaje en Python, desde los fundamentos hasta Programación Orientada a Objetos.
+Mi recorrido de Python desde los fundamentos y la Programación Orientada a Objetos hasta **Learn Advanced Python 3 (Codecademy, completado en diciembre de 2026)**.
 
-- 📖 [Ver los 24 volúmenes](./learning/python/)
+- 📖 [24 volúmenes de apuntes de Python](./learning/python/)
+- 🧩 **Python avanzado:** Logging · Programación funcional · SQLite · Concurrencia · Flask
 - 📚 [Biblioteca de recursos](./resources/)
 - 📘 [Ver eBook de Python](https://github.com/guillegiuu/from-zero-to-software-engineer/releases/download/v1.0.0/Python_Basics_GuilleGiu_Notes_v1.pdf)
+- 🏆 [Certificado de Python avanzado](./certificates/certificate_of_completion_advanced_python_codecademy_guille_giu.pdf)
 
 ➡️ **[Explorar Python](./learning/python/)**
 
@@ -64,15 +66,13 @@ Sintaxis, consultas y fundamentos de SQL organizados como material de estudio y 
 
 ## 🧠 Computer Science
 
-Mi recorrido por los fundamentos de Ciencias de la Computación.
+Formación en progreso en Codecademy, con práctica en **estructuras de datos, algoritmos y bases de datos**.
 
-- 📖 Teoría
-- 💻 Práctica
-- 📝 Quizzes
-- 🎯 Exámenes
-- 🧪 Mini proyectos
+- 🧠 **Estructuras y algoritmos:** listas enlazadas, pilas, colas, árboles, grafos, búsqueda, ordenamiento y complejidad.
+- 🗄️ **SQL y PostgreSQL:** consultas, índices, normalización y administración de bases de datos.
+- 💻 Proyectos y ejercicios para aplicar los conceptos.
 
-➡️ **Explorar Computer Science**
+➡️ **[Ver roadmap de Computer Science](./roadmap.md)**
 
 ---
 
@@ -106,10 +106,10 @@ Biblioteca de material de estudio, guías y recursos descargables.
 
 ## 📦 Proyectos
 
-Colección de proyectos prácticos desarrollados durante mi aprendizaje en Python.
+Colección de proyectos prácticos desarrollados durante mi aprendizaje en Python, organizados por dificultad en un repositorio independiente.
 
-- 🐍 Python Mini Projects
-- 🧠 Algoritmos y estructuras de datos
-- 🛠️ Ejercicios aplicados
+- 🍝 **[Basta Fazoolin' — Restaurant Management System](https://github.com/guillegiuu/python-mini-projects/tree/main/mini-projects/basta-fazoolin):** POO, composición de objetos, gestión de franquicias y menús.
+- 🧠 Algoritmos y estructuras de datos aplicados.
+- 🐍 Ejercicios y mini proyectos de Python organizados por nivel.
 
 ➡️ **[Explorar Python Mini Projects](https://github.com/guillegiuu/python-mini-projects)**
