@@ -84,6 +84,7 @@ Certificados obtenidos durante mi formación en Computer Science y desarrollo de
 |---|---|---|
 | Udemy | Computer Science 101 | [📄 Ver](certificates/Master%20The%20Theory%20Programming%20CS.pdf) |
 | Codecademy | Learn Python 3 | [📄 Ver](certificates/certificate_of_completion_python_codecademy.pdf) |
+| Codecademy | Learn Advanced Python 3 | [📄 Ver](certificates/certificate_of_completion_advanced_python_codecademy_guille_giu.pdf) |
 | W3Schools | Python Developer · Professional | [📄 Ver](certificates/certificate_of_completion_python.pdf) |
 | W3Schools | SQL Developer · Professional | [📄 Ver](certificates/certificate_of_completion_sql.pdf) |
 | Udemy | Excel · Análisis Financiero | [📄 Ver](certificates/excel_aplicado_analisis_financiero_3.pdf) |
